@@ -1,0 +1,757 @@
+﻿yil,suc_kodu,suc_turu,cinsiyet,hukumlu_giris_kaydi
+2007,1,Öldürme,Erkek,2955
+2007,1,Öldürme,Kadın,114
+2007,2,Yaralama,Erkek,9345
+2007,2,Yaralama,Kadın,205
+2007,3,Cinsel Suçlar,Erkek,862
+2007,3,Cinsel Suçlar,Kadın,10
+2007,4,Tehdit,Erkek,
+2007,4,Tehdit,Kadın,
+2007,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,265
+2007,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,12
+2007,7,Hakaret,Erkek,1402
+2007,7,Hakaret,Kadın,65
+2007,8,Hırsızlık,Erkek,7124
+2007,8,Hırsızlık,Kadın,406
+2007,9,Yağma (Gasp),Erkek,2329
+2007,9,Yağma (Gasp),Kadın,45
+2007,10,Mala Zarar Verme,Erkek,
+2007,10,Mala Zarar Verme,Kadın,
+2007,12,Trafik Suçları,Erkek,1849
+2007,12,Trafik Suçları,Kadın,16
+2007,14,Kötü Muamele,Erkek,443
+2007,14,Kötü Muamele,Kadın,12
+2007,18,Sahtecilik,Erkek,2055
+2007,18,Sahtecilik,Kadın,74
+2007,26,Dolandırıcılık,Erkek,12869
+2007,26,Dolandırıcılık,Kadın,505
+2007,30,Çek Kanunlarına Muhalefet,Erkek,
+2007,30,Çek Kanunlarına Muhalefet,Kadın,
+2007,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,4055
+2007,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,107
+2007,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,322
+2007,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,8
+2007,33,Zimmet,Erkek,128
+2007,33,Zimmet,Kadın,10
+2007,34,Rüşvet,Erkek,69
+2007,34,Rüşvet,Kadın,2
+2007,35,Kaçakçılık,Erkek,1378
+2007,35,Kaçakçılık,Kadın,17
+2007,36,Orman Suçları,Erkek,993
+2007,36,Orman Suçları,Kadın,14
+2007,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,4076
+2007,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,33
+2007,38,İcra İflas Kanununa Muhalefet,Erkek,52745
+2007,38,İcra İflas Kanununa Muhalefet,Kadın,2578
+2007,39,Askeri Ceza Kanununa Muhalefet,Erkek,8563
+2007,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2007,40,Görevi Yaptırmamak İçin Direnme,Erkek,
+2007,40,Görevi Yaptırmamak İçin Direnme,Kadın,
+2007,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,
+2007,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,
+2007,98,Diğer,Erkek,8794
+2007,98,Diğer,Kadın,283
+2007,99,Bilinmeyen,Erkek,
+2007,99,Bilinmeyen,Kadın,
+2008,1,Öldürme,Erkek,3298
+2008,1,Öldürme,Kadın,149
+2008,2,Yaralama,Erkek,7625
+2008,2,Yaralama,Kadın,177
+2008,3,Cinsel Suçlar,Erkek,970
+2008,3,Cinsel Suçlar,Kadın,16
+2008,4,Tehdit,Erkek,
+2008,4,Tehdit,Kadın,
+2008,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,368
+2008,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,11
+2008,7,Hakaret,Erkek,1232
+2008,7,Hakaret,Kadın,64
+2008,8,Hırsızlık,Erkek,6560
+2008,8,Hırsızlık,Kadın,373
+2008,9,Yağma (Gasp),Erkek,2494
+2008,9,Yağma (Gasp),Kadın,49
+2008,10,Mala Zarar Verme,Erkek,
+2008,10,Mala Zarar Verme,Kadın,
+2008,12,Trafik Suçları,Erkek,937
+2008,12,Trafik Suçları,Kadın,5
+2008,14,Kötü Muamele,Erkek,192
+2008,14,Kötü Muamele,Kadın,
+2008,18,Sahtecilik,Erkek,1776
+2008,18,Sahtecilik,Kadın,78
+2008,26,Dolandırıcılık,Erkek,11724
+2008,26,Dolandırıcılık,Kadın,571
+2008,30,Çek Kanunlarına Muhalefet,Erkek,
+2008,30,Çek Kanunlarına Muhalefet,Kadın,
+2008,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,4061
+2008,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,103
+2008,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,35
+2008,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,
+2008,33,Zimmet,Erkek,103
+2008,33,Zimmet,Kadın,8
+2008,34,Rüşvet,Erkek,45
+2008,34,Rüşvet,Kadın,2
+2008,35,Kaçakçılık,Erkek,1063
+2008,35,Kaçakçılık,Kadın,9
+2008,36,Orman Suçları,Erkek,479
+2008,36,Orman Suçları,Kadın,1
+2008,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,3484
+2008,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,33
+2008,38,İcra İflas Kanununa Muhalefet,Erkek,17391
+2008,38,İcra İflas Kanununa Muhalefet,Kadın,784
+2008,39,Askeri Ceza Kanununa Muhalefet,Erkek,3042
+2008,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2008,40,Görevi Yaptırmamak İçin Direnme,Erkek,
+2008,40,Görevi Yaptırmamak İçin Direnme,Kadın,
+2008,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,
+2008,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,
+2008,98,Diğer,Erkek,7018
+2008,98,Diğer,Kadın,241
+2008,99,Bilinmeyen,Erkek,
+2008,99,Bilinmeyen,Kadın,
+2009,1,Öldürme,Erkek,1466
+2009,1,Öldürme,Kadın,48
+2009,2,Yaralama,Erkek,7426
+2009,2,Yaralama,Kadın,220
+2009,3,Cinsel Suçlar,Erkek,546
+2009,3,Cinsel Suçlar,Kadın,16
+2009,4,Tehdit,Erkek,
+2009,4,Tehdit,Kadın,
+2009,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,333
+2009,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,16
+2009,7,Hakaret,Erkek,1040
+2009,7,Hakaret,Kadın,64
+2009,8,Hırsızlık,Erkek,5452
+2009,8,Hırsızlık,Kadın,306
+2009,9,Yağma (Gasp),Erkek,1119
+2009,9,Yağma (Gasp),Kadın,26
+2009,10,Mala Zarar Verme,Erkek,
+2009,10,Mala Zarar Verme,Kadın,
+2009,12,Trafik Suçları,Erkek,733
+2009,12,Trafik Suçları,Kadın,1
+2009,14,Kötü Muamele,Erkek,60
+2009,14,Kötü Muamele,Kadın,6
+2009,18,Sahtecilik,Erkek,1522
+2009,18,Sahtecilik,Kadın,70
+2009,26,Dolandırıcılık,Erkek,10295
+2009,26,Dolandırıcılık,Kadın,525
+2009,30,Çek Kanunlarına Muhalefet,Erkek,
+2009,30,Çek Kanunlarına Muhalefet,Kadın,
+2009,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,1492
+2009,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,84
+2009,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,1001
+2009,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,27
+2009,33,Zimmet,Erkek,61
+2009,33,Zimmet,Kadın,4
+2009,34,Rüşvet,Erkek,32
+2009,34,Rüşvet,Kadın,
+2009,35,Kaçakçılık,Erkek,928
+2009,35,Kaçakçılık,Kadın,7
+2009,36,Orman Suçları,Erkek,373
+2009,36,Orman Suçları,Kadın,5
+2009,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,2375
+2009,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,20
+2009,38,İcra İflas Kanununa Muhalefet,Erkek,18760
+2009,38,İcra İflas Kanununa Muhalefet,Kadın,1109
+2009,39,Askeri Ceza Kanununa Muhalefet,Erkek,6582
+2009,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2009,40,Görevi Yaptırmamak İçin Direnme,Erkek,
+2009,40,Görevi Yaptırmamak İçin Direnme,Kadın,
+2009,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,
+2009,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,
+2009,98,Diğer,Erkek,9585
+2009,98,Diğer,Kadın,486
+2009,99,Bilinmeyen,Erkek,126
+2009,99,Bilinmeyen,Kadın,2
+2010,1,Öldürme,Erkek,2838
+2010,1,Öldürme,Kadın,120
+2010,2,Yaralama,Erkek,8184
+2010,2,Yaralama,Kadın,216
+2010,3,Cinsel Suçlar,Erkek,895
+2010,3,Cinsel Suçlar,Kadın,14
+2010,4,Tehdit,Erkek,
+2010,4,Tehdit,Kadın,
+2010,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,532
+2010,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,29
+2010,7,Hakaret,Erkek,1152
+2010,7,Hakaret,Kadın,61
+2010,8,Hırsızlık,Erkek,6136
+2010,8,Hırsızlık,Kadın,391
+2010,9,Yağma (Gasp),Erkek,1736
+2010,9,Yağma (Gasp),Kadın,62
+2010,10,Mala Zarar Verme,Erkek,
+2010,10,Mala Zarar Verme,Kadın,
+2010,12,Trafik Suçları,Erkek,586
+2010,12,Trafik Suçları,Kadın,4
+2010,14,Kötü Muamele,Erkek,77
+2010,14,Kötü Muamele,Kadın,3
+2010,18,Sahtecilik,Erkek,1990
+2010,18,Sahtecilik,Kadın,69
+2010,26,Dolandırıcılık,Erkek,10856
+2010,26,Dolandırıcılık,Kadın,578
+2010,30,Çek Kanunlarına Muhalefet,Erkek,
+2010,30,Çek Kanunlarına Muhalefet,Kadın,
+2010,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,3053
+2010,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,86
+2010,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,1265
+2010,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,11
+2010,33,Zimmet,Erkek,66
+2010,33,Zimmet,Kadın,3
+2010,34,Rüşvet,Erkek,18
+2010,34,Rüşvet,Kadın,3
+2010,35,Kaçakçılık,Erkek,837
+2010,35,Kaçakçılık,Kadın,9
+2010,36,Orman Suçları,Erkek,357
+2010,36,Orman Suçları,Kadın,2
+2010,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,2662
+2010,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,17
+2010,38,İcra İflas Kanununa Muhalefet,Erkek,25903
+2010,38,İcra İflas Kanununa Muhalefet,Kadın,1459
+2010,39,Askeri Ceza Kanununa Muhalefet,Erkek,7797
+2010,39,Askeri Ceza Kanununa Muhalefet,Kadın,3
+2010,40,Görevi Yaptırmamak İçin Direnme,Erkek,
+2010,40,Görevi Yaptırmamak İçin Direnme,Kadın,
+2010,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,
+2010,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,
+2010,98,Diğer,Erkek,7899
+2010,98,Diğer,Kadın,382
+2010,99,Bilinmeyen,Erkek,101
+2010,99,Bilinmeyen,Kadın,2
+2011,1,Öldürme,Erkek,3358
+2011,1,Öldürme,Kadın,126
+2011,2,Yaralama,Erkek,7730
+2011,2,Yaralama,Kadın,155
+2011,3,Cinsel Suçlar,Erkek,813
+2011,3,Cinsel Suçlar,Kadın,15
+2011,4,Tehdit,Erkek,
+2011,4,Tehdit,Kadın,
+2011,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,693
+2011,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,30
+2011,7,Hakaret,Erkek,955
+2011,7,Hakaret,Kadın,41
+2011,8,Hırsızlık,Erkek,6112
+2011,8,Hırsızlık,Kadın,333
+2011,9,Yağma (Gasp),Erkek,2162
+2011,9,Yağma (Gasp),Kadın,63
+2011,10,Mala Zarar Verme,Erkek,
+2011,10,Mala Zarar Verme,Kadın,
+2011,12,Trafik Suçları,Erkek,451
+2011,12,Trafik Suçları,Kadın,2
+2011,14,Kötü Muamele,Erkek,58
+2011,14,Kötü Muamele,Kadın,3
+2011,18,Sahtecilik,Erkek,2004
+2011,18,Sahtecilik,Kadın,73
+2011,26,Dolandırıcılık,Erkek,1044
+2011,26,Dolandırıcılık,Kadın,59
+2011,30,Çek Kanunlarına Muhalefet,Erkek,8418
+2011,30,Çek Kanunlarına Muhalefet,Kadın,528
+2011,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,2714
+2011,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,97
+2011,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,1303
+2011,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,17
+2011,33,Zimmet,Erkek,79
+2011,33,Zimmet,Kadın,8
+2011,34,Rüşvet,Erkek,12
+2011,34,Rüşvet,Kadın,1
+2011,35,Kaçakçılık,Erkek,878
+2011,35,Kaçakçılık,Kadın,3
+2011,36,Orman Suçları,Erkek,304
+2011,36,Orman Suçları,Kadın,5
+2011,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,3008
+2011,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,20
+2011,38,İcra İflas Kanununa Muhalefet,Erkek,23412
+2011,38,İcra İflas Kanununa Muhalefet,Kadın,1393
+2011,39,Askeri Ceza Kanununa Muhalefet,Erkek,2981
+2011,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2011,40,Görevi Yaptırmamak İçin Direnme,Erkek,
+2011,40,Görevi Yaptırmamak İçin Direnme,Kadın,
+2011,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,
+2011,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,
+2011,98,Diğer,Erkek,8264
+2011,98,Diğer,Kadın,371
+2011,99,Bilinmeyen,Erkek,
+2011,99,Bilinmeyen,Kadın,
+2012,1,Öldürme,Erkek,6262
+2012,1,Öldürme,Kadın,172
+2012,2,Yaralama,Erkek,15038
+2012,2,Yaralama,Kadın,267
+2012,3,Cinsel Suçlar,Erkek,2225
+2012,3,Cinsel Suçlar,Kadın,33
+2012,4,Tehdit,Erkek,
+2012,4,Tehdit,Kadın,
+2012,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,879
+2012,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,23
+2012,7,Hakaret,Erkek,1597
+2012,7,Hakaret,Kadın,70
+2012,8,Hırsızlık,Erkek,11320
+2012,8,Hırsızlık,Kadın,638
+2012,9,Yağma (Gasp),Erkek,3558
+2012,9,Yağma (Gasp),Kadın,109
+2012,10,Mala Zarar Verme,Erkek,
+2012,10,Mala Zarar Verme,Kadın,
+2012,12,Trafik Suçları,Erkek,787
+2012,12,Trafik Suçları,Kadın,6
+2012,14,Kötü Muamele,Erkek,60
+2012,14,Kötü Muamele,Kadın,6
+2012,18,Sahtecilik,Erkek,3727
+2012,18,Sahtecilik,Kadın,127
+2012,26,Dolandırıcılık,Erkek,1833
+2012,26,Dolandırıcılık,Kadın,93
+2012,30,Çek Kanunlarına Muhalefet,Erkek,668
+2012,30,Çek Kanunlarına Muhalefet,Kadın,39
+2012,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,5991
+2012,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,171
+2012,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,1770
+2012,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,42
+2012,33,Zimmet,Erkek,223
+2012,33,Zimmet,Kadın,6
+2012,34,Rüşvet,Erkek,52
+2012,34,Rüşvet,Kadın,4
+2012,35,Kaçakçılık,Erkek,1128
+2012,35,Kaçakçılık,Kadın,8
+2012,36,Orman Suçları,Erkek,386
+2012,36,Orman Suçları,Kadın,2
+2012,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,5386
+2012,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,39
+2012,38,İcra İflas Kanununa Muhalefet,Erkek,29053
+2012,38,İcra İflas Kanununa Muhalefet,Kadın,1465
+2012,39,Askeri Ceza Kanununa Muhalefet,Erkek,3102
+2012,39,Askeri Ceza Kanununa Muhalefet,Kadın,1
+2012,40,Görevi Yaptırmamak İçin Direnme,Erkek,
+2012,40,Görevi Yaptırmamak İçin Direnme,Kadın,
+2012,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,
+2012,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,
+2012,98,Diğer,Erkek,16565
+2012,98,Diğer,Kadın,565
+2012,99,Bilinmeyen,Erkek,
+2012,99,Bilinmeyen,Kadın,
+2013,1,Öldürme,Erkek,6382
+2013,1,Öldürme,Kadın,152
+2013,2,Yaralama,Erkek,29180
+2013,2,Yaralama,Kadın,638
+2013,3,Cinsel Suçlar,Erkek,4078
+2013,3,Cinsel Suçlar,Kadın,65
+2013,4,Tehdit,Erkek,5403
+2013,4,Tehdit,Kadın,91
+2013,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,2310
+2013,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,73
+2013,7,Hakaret,Erkek,3515
+2013,7,Hakaret,Kadın,161
+2013,8,Hırsızlık,Erkek,20876
+2013,8,Hırsızlık,Kadın,1467
+2013,9,Yağma (Gasp),Erkek,4734
+2013,9,Yağma (Gasp),Kadın,143
+2013,10,Mala Zarar Verme,Erkek,3370
+2013,10,Mala Zarar Verme,Kadın,153
+2013,12,Trafik Suçları,Erkek,1155
+2013,12,Trafik Suçları,Kadın,6
+2013,14,Kötü Muamele,Erkek,90
+2013,14,Kötü Muamele,Kadın,8
+2013,18,Sahtecilik,Erkek,6280
+2013,18,Sahtecilik,Kadın,212
+2013,26,Dolandırıcılık,Erkek,2328
+2013,26,Dolandırıcılık,Kadın,135
+2013,30,Çek Kanunlarına Muhalefet,Erkek,
+2013,30,Çek Kanunlarına Muhalefet,Kadın,
+2013,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,8849
+2013,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,328
+2013,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,2629
+2013,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,45
+2013,33,Zimmet,Erkek,399
+2013,33,Zimmet,Kadın,17
+2013,34,Rüşvet,Erkek,243
+2013,34,Rüşvet,Kadın,8
+2013,35,Kaçakçılık,Erkek,3001
+2013,35,Kaçakçılık,Kadın,26
+2013,36,Orman Suçları,Erkek,782
+2013,36,Orman Suçları,Kadın,32
+2013,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,8913
+2013,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,50
+2013,38,İcra İflas Kanununa Muhalefet,Erkek,18036
+2013,38,İcra İflas Kanununa Muhalefet,Kadın,665
+2013,39,Askeri Ceza Kanununa Muhalefet,Erkek,250
+2013,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2013,40,Görevi Yaptırmamak İçin Direnme,Erkek,2000
+2013,40,Görevi Yaptırmamak İçin Direnme,Kadın,58
+2013,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,4640
+2013,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,80
+2013,98,Diğer,Erkek,16741
+2013,98,Diğer,Kadın,914
+2013,99,Bilinmeyen,Erkek,
+2013,99,Bilinmeyen,Kadın,
+2014,1,Öldürme,Erkek,8701
+2014,1,Öldürme,Kadın,184
+2014,2,Yaralama,Erkek,24239
+2014,2,Yaralama,Kadın,567
+2014,3,Cinsel Suçlar,Erkek,5477
+2014,3,Cinsel Suçlar,Kadın,57
+2014,4,Tehdit,Erkek,6622
+2014,4,Tehdit,Kadın,106
+2014,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,3290
+2014,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,96
+2014,7,Hakaret,Erkek,3300
+2014,7,Hakaret,Kadın,128
+2014,8,Hırsızlık,Erkek,27965
+2014,8,Hırsızlık,Kadın,1942
+2014,9,Yağma (Gasp),Erkek,7811
+2014,9,Yağma (Gasp),Kadın,201
+2014,10,Mala Zarar Verme,Erkek,2369
+2014,10,Mala Zarar Verme,Kadın,81
+2014,12,Trafik Suçları,Erkek,1737
+2014,12,Trafik Suçları,Kadın,7
+2014,14,Kötü Muamele,Erkek,61
+2014,14,Kötü Muamele,Kadın,6
+2014,18,Sahtecilik,Erkek,6858
+2014,18,Sahtecilik,Kadın,279
+2014,26,Dolandırıcılık,Erkek,3420
+2014,26,Dolandırıcılık,Kadın,211
+2014,30,Çek Kanunlarına Muhalefet,Erkek,
+2014,30,Çek Kanunlarına Muhalefet,Kadın,
+2014,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,11222
+2014,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,450
+2014,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,2614
+2014,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,55
+2014,33,Zimmet,Erkek,345
+2014,33,Zimmet,Kadın,23
+2014,34,Rüşvet,Erkek,158
+2014,34,Rüşvet,Kadın,4
+2014,35,Kaçakçılık,Erkek,3031
+2014,35,Kaçakçılık,Kadın,38
+2014,36,Orman Suçları,Erkek,458
+2014,36,Orman Suçları,Kadın,14
+2014,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,4881
+2014,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,29
+2014,38,İcra İflas Kanununa Muhalefet,Erkek,13450
+2014,38,İcra İflas Kanununa Muhalefet,Kadın,571
+2014,39,Askeri Ceza Kanununa Muhalefet,Erkek,244
+2014,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2014,40,Görevi Yaptırmamak İçin Direnme,Erkek,1654
+2014,40,Görevi Yaptırmamak İçin Direnme,Kadın,41
+2014,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,4725
+2014,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,79
+2014,98,Diğer,Erkek,19814
+2014,98,Diğer,Kadın,1116
+2014,99,Bilinmeyen,Erkek,
+2014,99,Bilinmeyen,Kadın,
+2015,1,Öldürme,Erkek,8107
+2015,1,Öldürme,Kadın,196
+2015,2,Yaralama,Erkek,23195
+2015,2,Yaralama,Kadın,535
+2015,3,Cinsel Suçlar,Erkek,5286
+2015,3,Cinsel Suçlar,Kadın,54
+2015,4,Tehdit,Erkek,7640
+2015,4,Tehdit,Kadın,168
+2015,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,2624
+2015,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,78
+2015,7,Hakaret,Erkek,2965
+2015,7,Hakaret,Kadın,178
+2015,8,Hırsızlık,Erkek,28116
+2015,8,Hırsızlık,Kadın,1977
+2015,9,Yağma (Gasp),Erkek,9799
+2015,9,Yağma (Gasp),Kadın,246
+2015,10,Mala Zarar Verme,Erkek,2224
+2015,10,Mala Zarar Verme,Kadın,84
+2015,12,Trafik Suçları,Erkek,2558
+2015,12,Trafik Suçları,Kadın,26
+2015,14,Kötü Muamele,Erkek,45
+2015,14,Kötü Muamele,Kadın,9
+2015,18,Sahtecilik,Erkek,6122
+2015,18,Sahtecilik,Kadın,214
+2015,26,Dolandırıcılık,Erkek,3572
+2015,26,Dolandırıcılık,Kadın,208
+2015,30,Çek Kanunlarına Muhalefet,Erkek,
+2015,30,Çek Kanunlarına Muhalefet,Kadın,
+2015,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,11599
+2015,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,544
+2015,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,3468
+2015,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,64
+2015,33,Zimmet,Erkek,208
+2015,33,Zimmet,Kadın,9
+2015,34,Rüşvet,Erkek,77
+2015,34,Rüşvet,Kadın,7
+2015,35,Kaçakçılık,Erkek,3128
+2015,35,Kaçakçılık,Kadın,40
+2015,36,Orman Suçları,Erkek,311
+2015,36,Orman Suçları,Kadın,6
+2015,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,4188
+2015,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,38
+2015,38,İcra İflas Kanununa Muhalefet,Erkek,12393
+2015,38,İcra İflas Kanununa Muhalefet,Kadın,631
+2015,39,Askeri Ceza Kanununa Muhalefet,Erkek,408
+2015,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2015,40,Görevi Yaptırmamak İçin Direnme,Erkek,1435
+2015,40,Görevi Yaptırmamak İçin Direnme,Kadın,35
+2015,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,5167
+2015,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,79
+2015,98,Diğer,Erkek,17804
+2015,98,Diğer,Kadın,861
+2015,99,Bilinmeyen,Erkek,
+2015,99,Bilinmeyen,Kadın,
+2016,1,Öldürme,Erkek,7282
+2016,1,Öldürme,Kadın,162
+2016,2,Yaralama,Erkek,23012
+2016,2,Yaralama,Kadın,573
+2016,3,Cinsel Suçlar,Erkek,5456
+2016,3,Cinsel Suçlar,Kadın,53
+2016,4,Tehdit,Erkek,9390
+2016,4,Tehdit,Kadın,244
+2016,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,2944
+2016,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,131
+2016,7,Hakaret,Erkek,3536
+2016,7,Hakaret,Kadın,194
+2016,8,Hırsızlık,Erkek,29627
+2016,8,Hırsızlık,Kadın,2027
+2016,9,Yağma (Gasp),Erkek,9443
+2016,9,Yağma (Gasp),Kadın,247
+2016,10,Mala Zarar Verme,Erkek,2340
+2016,10,Mala Zarar Verme,Kadın,88
+2016,12,Trafik Suçları,Erkek,3386
+2016,12,Trafik Suçları,Kadın,29
+2016,14,Kötü Muamele,Erkek,51
+2016,14,Kötü Muamele,Kadın,5
+2016,18,Sahtecilik,Erkek,7515
+2016,18,Sahtecilik,Kadın,272
+2016,26,Dolandırıcılık,Erkek,4906
+2016,26,Dolandırıcılık,Kadın,273
+2016,30,Çek Kanunlarına Muhalefet,Erkek,
+2016,30,Çek Kanunlarına Muhalefet,Kadın,
+2016,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,13840
+2016,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,675
+2016,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,3724
+2016,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,73
+2016,33,Zimmet,Erkek,163
+2016,33,Zimmet,Kadın,5
+2016,34,Rüşvet,Erkek,125
+2016,34,Rüşvet,Kadın,8
+2016,35,Kaçakçılık,Erkek,3824
+2016,35,Kaçakçılık,Kadın,54
+2016,36,Orman Suçları,Erkek,300
+2016,36,Orman Suçları,Kadın,3
+2016,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,4121
+2016,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,42
+2016,38,İcra İflas Kanununa Muhalefet,Erkek,16602
+2016,38,İcra İflas Kanununa Muhalefet,Kadın,886
+2016,39,Askeri Ceza Kanununa Muhalefet,Erkek,708
+2016,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2016,40,Görevi Yaptırmamak İçin Direnme,Erkek,1476
+2016,40,Görevi Yaptırmamak İçin Direnme,Kadın,35
+2016,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,5149
+2016,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,79
+2016,98,Diğer,Erkek,21581
+2016,98,Diğer,Kadın,1060
+2016,99,Bilinmeyen,Erkek,
+2016,99,Bilinmeyen,Kadın,
+2017,1,Öldürme,Erkek,7885
+2017,1,Öldürme,Kadın,161
+2017,2,Yaralama,Erkek,25872
+2017,2,Yaralama,Kadın,667
+2017,3,Cinsel Suçlar,Erkek,5123
+2017,3,Cinsel Suçlar,Kadın,53
+2017,4,Tehdit,Erkek,8056
+2017,4,Tehdit,Kadın,177
+2017,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,2834
+2017,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,110
+2017,7,Hakaret,Erkek,3607
+2017,7,Hakaret,Kadın,205
+2017,8,Hırsızlık,Erkek,34933
+2017,8,Hırsızlık,Kadın,2274
+2017,9,Yağma (Gasp),Erkek,12030
+2017,9,Yağma (Gasp),Kadın,250
+2017,10,Mala Zarar Verme,Erkek,2112
+2017,10,Mala Zarar Verme,Kadın,66
+2017,12,Trafik Suçları,Erkek,5366
+2017,12,Trafik Suçları,Kadın,63
+2017,14,Kötü Muamele,Erkek,55
+2017,14,Kötü Muamele,Kadın,28
+2017,18,Sahtecilik,Erkek,8235
+2017,18,Sahtecilik,Kadın,330
+2017,26,Dolandırıcılık,Erkek,5474
+2017,26,Dolandırıcılık,Kadın,271
+2017,30,Çek Kanunlarına Muhalefet,Erkek,
+2017,30,Çek Kanunlarına Muhalefet,Kadın,
+2017,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,14886
+2017,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,679
+2017,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,6790
+2017,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,132
+2017,33,Zimmet,Erkek,166
+2017,33,Zimmet,Kadın,10
+2017,34,Rüşvet,Erkek,148
+2017,34,Rüşvet,Kadın,4
+2017,35,Kaçakçılık,Erkek,6155
+2017,35,Kaçakçılık,Kadın,158
+2017,36,Orman Suçları,Erkek,476
+2017,36,Orman Suçları,Kadın,6
+2017,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,5394
+2017,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,51
+2017,38,İcra İflas Kanununa Muhalefet,Erkek,15835
+2017,38,İcra İflas Kanununa Muhalefet,Kadın,860
+2017,39,Askeri Ceza Kanununa Muhalefet,Erkek,907
+2017,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2017,40,Görevi Yaptırmamak İçin Direnme,Erkek,2300
+2017,40,Görevi Yaptırmamak İçin Direnme,Kadın,80
+2017,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,4705
+2017,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,90
+2017,98,Diğer,Erkek,28097
+2017,98,Diğer,Kadın,1561
+2017,99,Bilinmeyen,Erkek,
+2017,99,Bilinmeyen,Kadın,
+2018,1,Öldürme,Erkek,9095
+2018,1,Öldürme,Kadın,235
+2018,2,Yaralama,Erkek,32259
+2018,2,Yaralama,Kadın,754
+2018,3,Cinsel Suçlar,Erkek,5726
+2018,3,Cinsel Suçlar,Kadın,48
+2018,4,Tehdit,Erkek,10751
+2018,4,Tehdit,Kadın,287
+2018,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,3496
+2018,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,130
+2018,7,Hakaret,Erkek,4062
+2018,7,Hakaret,Kadın,234
+2018,8,Hırsızlık,Erkek,42707
+2018,8,Hırsızlık,Kadın,2710
+2018,9,Yağma (Gasp),Erkek,14945
+2018,9,Yağma (Gasp),Kadın,362
+2018,10,Mala Zarar Verme,Erkek,2622
+2018,10,Mala Zarar Verme,Kadın,99
+2018,12,Trafik Suçları,Erkek,8071
+2018,12,Trafik Suçları,Kadın,112
+2018,14,Kötü Muamele,Erkek,71
+2018,14,Kötü Muamele,Kadın,35
+2018,18,Sahtecilik,Erkek,8648
+2018,18,Sahtecilik,Kadın,341
+2018,26,Dolandırıcılık,Erkek,7649
+2018,26,Dolandırıcılık,Kadın,354
+2018,30,Çek Kanunlarına Muhalefet,Erkek,
+2018,30,Çek Kanunlarına Muhalefet,Kadın,
+2018,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,17150
+2018,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,748
+2018,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,10178
+2018,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,196
+2018,33,Zimmet,Erkek,212
+2018,33,Zimmet,Kadın,8
+2018,34,Rüşvet,Erkek,172
+2018,34,Rüşvet,Kadın,3
+2018,35,Kaçakçılık,Erkek,9440
+2018,35,Kaçakçılık,Kadın,222
+2018,36,Orman Suçları,Erkek,625
+2018,36,Orman Suçları,Kadın,46
+2018,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,6210
+2018,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,70
+2018,38,İcra İflas Kanununa Muhalefet,Erkek,14559
+2018,38,İcra İflas Kanununa Muhalefet,Kadın,823
+2018,39,Askeri Ceza Kanununa Muhalefet,Erkek,2041
+2018,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2018,40,Görevi Yaptırmamak İçin Direnme,Erkek,2856
+2018,40,Görevi Yaptırmamak İçin Direnme,Kadın,93
+2018,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,5084
+2018,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,119
+2018,98,Diğer,Erkek,38009
+2018,98,Diğer,Kadın,2101
+2018,99,Bilinmeyen,Erkek,85
+2018,99,Bilinmeyen,Kadın,3
+2019,1,Öldürme,Erkek,9335
+2019,1,Öldürme,Kadın,235
+2019,2,Yaralama,Erkek,33940
+2019,2,Yaralama,Kadın,953
+2019,3,Cinsel Suçlar,Erkek,5758
+2019,3,Cinsel Suçlar,Kadın,42
+2019,4,Tehdit,Erkek,13833
+2019,4,Tehdit,Kadın,402
+2019,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,3055
+2019,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,118
+2019,7,Hakaret,Erkek,3994
+2019,7,Hakaret,Kadın,243
+2019,8,Hırsızlık,Erkek,40034
+2019,8,Hırsızlık,Kadın,2712
+2019,9,Yağma (Gasp),Erkek,12969
+2019,9,Yağma (Gasp),Kadın,325
+2019,10,Mala Zarar Verme,Erkek,2772
+2019,10,Mala Zarar Verme,Kadın,111
+2019,12,Trafik Suçları,Erkek,11084
+2019,12,Trafik Suçları,Kadın,135
+2019,14,Kötü Muamele,Erkek,87
+2019,14,Kötü Muamele,Kadın,54
+2019,18,Sahtecilik,Erkek,8160
+2019,18,Sahtecilik,Kadın,330
+2019,26,Dolandırıcılık,Erkek,7533
+2019,26,Dolandırıcılık,Kadın,413
+2019,30,Çek Kanunlarına Muhalefet,Erkek,
+2019,30,Çek Kanunlarına Muhalefet,Kadın,
+2019,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,18778
+2019,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,968
+2019,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,11666
+2019,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,274
+2019,33,Zimmet,Erkek,200
+2019,33,Zimmet,Kadın,10
+2019,34,Rüşvet,Erkek,156
+2019,34,Rüşvet,Kadın,2
+2019,35,Kaçakçılık,Erkek,7896
+2019,35,Kaçakçılık,Kadın,213
+2019,36,Orman Suçları,Erkek,816
+2019,36,Orman Suçları,Kadın,28
+2019,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,6988
+2019,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,90
+2019,38,İcra İflas Kanununa Muhalefet,Erkek,14457
+2019,38,İcra İflas Kanununa Muhalefet,Kadın,774
+2019,39,Askeri Ceza Kanununa Muhalefet,Erkek,3251
+2019,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2019,40,Görevi Yaptırmamak İçin Direnme,Erkek,3575
+2019,40,Görevi Yaptırmamak İçin Direnme,Kadın,152
+2019,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,4985
+2019,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,134
+2019,98,Diğer,Erkek,44852
+2019,98,Diğer,Kadın,2623
+2019,99,Bilinmeyen,Erkek,45
+2019,99,Bilinmeyen,Kadın,
+2020,1,Öldürme,Erkek,5915
+2020,1,Öldürme,Kadın,164
+2020,2,Yaralama,Erkek,39411
+2020,2,Yaralama,Kadın,1032
+2020,3,Cinsel Suçlar,Erkek,4858
+2020,3,Cinsel Suçlar,Kadın,29
+2020,4,Tehdit,Erkek,8901
+2020,4,Tehdit,Kadın,315
+2020,5,Kişiyi Hürriyetinden Yoksun Kılma,Erkek,4578
+2020,5,Kişiyi Hürriyetinden Yoksun Kılma,Kadın,169
+2020,7,Hakaret,Erkek,4111
+2020,7,Hakaret,Kadın,222
+2020,8,Hırsızlık,Erkek,36670
+2020,8,Hırsızlık,Kadın,2605
+2020,9,Yağma (Gasp),Erkek,7086
+2020,9,Yağma (Gasp),Kadın,262
+2020,10,Mala Zarar Verme,Erkek,2222
+2020,10,Mala Zarar Verme,Kadın,116
+2020,12,Trafik Suçları,Erkek,15167
+2020,12,Trafik Suçları,Kadın,195
+2020,14,Kötü Muamele,Erkek,81
+2020,14,Kötü Muamele,Kadın,61
+2020,18,Sahtecilik,Erkek,6328
+2020,18,Sahtecilik,Kadın,321
+2020,26,Dolandırıcılık,Erkek,8418
+2020,26,Dolandırıcılık,Kadın,537
+2020,30,Çek Kanunlarına Muhalefet,Erkek,
+2020,30,Çek Kanunlarına Muhalefet,Kadın,
+2020,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Erkek,11531
+2020,31,Uyuşturucu Veya Uyarıcı Madde İmal Ve Ticareti,Kadın,708
+2020,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Erkek,11125
+2020,32,"Uyuşturucu Veya Uyarıcı Madde Kullanma, Satın Alma",Kadın,249
+2020,33,Zimmet,Erkek,186
+2020,33,Zimmet,Kadın,23
+2020,34,Rüşvet,Erkek,109
+2020,34,Rüşvet,Kadın,
+2020,35,Kaçakçılık,Erkek,3317
+2020,35,Kaçakçılık,Kadın,93
+2020,36,Orman Suçları,Erkek,650
+2020,36,Orman Suçları,Kadın,22
+2020,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Erkek,8714
+2020,37,Ateşli Silahlar Ve Bıçaklar İle İlgili Suçlar,Kadın,85
+2020,38,İcra İflas Kanununa Muhalefet,Erkek,13001
+2020,38,İcra İflas Kanununa Muhalefet,Kadın,663
+2020,39,Askeri Ceza Kanununa Muhalefet,Erkek,4212
+2020,39,Askeri Ceza Kanununa Muhalefet,Kadın,
+2020,40,Görevi Yaptırmamak İçin Direnme,Erkek,4102
+2020,40,Görevi Yaptırmamak İçin Direnme,Kadın,125
+2020,41,Ailenin Korunması Tedbirine Aykırılık,Erkek,5760
+2020,41,Ailenin Korunması Tedbirine Aykırılık,Kadın,132
+2020,98,Diğer,Erkek,41166
+2020,98,Diğer,Kadın,2383
+2020,99,Bilinmeyen,Erkek,235
+2020,99,Bilinmeyen,Kadın,6
